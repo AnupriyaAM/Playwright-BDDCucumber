@@ -1,0 +1,31 @@
+{
+  "name": "playwright-bddcucumber",
+  "version": "1.0.0",
+  "description": "End-to-end test automation framework using Playwright with BDD Cucumber for behaviour-driven testing.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cucumber-js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnupriyaAM/Playwright-BDDCucumber.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AnupriyaAM/Playwright-BDDCucumber/issues"
+  },
+  "homepage": "https://github.com/AnupriyaAM/Playwright-BDDCucumber#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@faker-js/faker": "^10.0.0",
+    "@playwright/test": "^1.55.1",
+    "@types/node": "^24.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "fs": "^0.0.1-security"
+  }
+}
